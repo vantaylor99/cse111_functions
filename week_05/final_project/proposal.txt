@@ -1,0 +1,40 @@
+CSE 111 Proposal for a Student Chosen Program
+
+    (This is a proposal. All proposals are written with our best
+    knowledge at the beginning of a project. As we progress from the
+    beginning to the end of a project, we gain more knowledge, and we
+    change some of our proposed ideas. This is part of completing any
+    project and is fine.  However, we still must write a proposal so
+    that our teachers or supervisors know what we intend to do. Please
+    answer each of the following questions to the best of your
+    knowledge.)
+
+1. What is the title of your program? Pollen threshold
+
+2. What real-world problem will your program address or help to solve? Helping users to determine if current pollen counts will cause them to have allergic reactions or experience "allergies"
+
+3. What will you learn from developing this program? Working more with CSV's and potentially grabbing data from an API. I've never done that, it might be too advanced but at the very least CSV's. 
+If I can't do the API stuff I'll explore making a graphic interface for the program. Nothing crazy just something simple. 
+
+4. What Python modules will your program use? csv, whatever module is used for API's, and potentially matplotlib. 
+
+    (Some examples are: csv, datetime, functools, matplotlib, math,
+    pandas, pytest, random, requests, and tkinter.)
+
+5. List the names of functions you will need? GetPollenCounts() CalculatePollenThreshold() D
+
+    (Remember that the most reusable functions don't get user input and
+    don't print results but instead have parameters and return a result.
+    Functions that get user input and print results are important and do
+    useful work but are not easily reusable.)
+
+    (Remember also that it's hard to test functions that get user input
+    and print results. It's easy to test functions that don't get user
+    input and don't print results but instead have parameters and return
+    a result. Therefore, you should write most of your program functions
+    to have parameters and return a result.)
+
+6. List the names of the test functions you will write. TestGetPollenCounts() and TestCalculatePollenThreshold()
+
+(side note, I know I'm using C# naming methods but I'm in a C# class and this will help me for the long term, I am aware that python uses "_"'s typically. )
+
